@@ -1,0 +1,25 @@
+Website verification notes
+==========================
+
+I updated the site in three main ways:
+
+1. Visual design
+   - Replaced the pink/blush theme with a professional light academic palette: off-white background, navy primary accents, teal reliability accents, and subtle gold only for the NAIRR compute badge.
+   - Improved mobile responsiveness, spacing, card hierarchy, contrast, sticky navigation, scroll progress, back-to-top button, and image fallback.
+
+2. Wording fixes
+   - Replaced “Ph.D. Candidate” with “Ph.D. Student / doctoral researcher” because the strongest confirmed wording is Ph.D. student, not necessarily candidate.
+   - Removed the “advanced to candidacy” news item because that needs explicit confirmation before publishing.
+   - Changed “Open to Summer 2026 Research Internships” to the more future-proof “Open to research internships and collaborations.”
+
+3. Publication and venue cleanup
+   - CCNC 2026: Paragraph-Level Hallucination Detection and Correction for Trustworthy Large Language Models in Networked Systems.
+   - IEEE AITest 2025: REVISE: A Framework for Paragraph-Level Misinformation Correction in Large Language Models.
+   - IEEE TPS-ISA 2025: Detecting and Correcting Hallucinations in Paragraph-Level Text with Ensemble-Based Evaluation.
+   - IEEE MobiSecServ 2024: Assessing Hallucination in Large Language Models Under Adversarial Attacks.
+
+Items to double-check before public upload
+-----------------------------------------
+- If your department officially recognizes you as a Ph.D. candidate, you can change “Ph.D. Student” back to “Ph.D. Candidate.”
+- If your IIT Jodhpur degree is officially M.E. or M.S. rather than M.Tech, change the education line accordingly.
+- Confirm whether you want the NAIRR PI sentence to include “PI: Dr. Heena Rathore” on the public page. I kept the visible site concise.
